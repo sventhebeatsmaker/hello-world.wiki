@@ -4,10 +4,10 @@ And so it starts!
 ##Overview
 This documentation is intended to help create one repository of information for maintaining and updating the software of Criteria Corp. 
 
-*HireSelect  
-*Criteria Corp Intranet  
-*Marketing Site  
-*JobFlare  
+* HireSelect  
+* Criteria Corp Intranet  
+* Marketing Site  
+* JobFlare  
 
 ##How to use this documentation
 ![samplegif1](https://cloud.githubusercontent.com/assets/22358376/19540790/b732a252-9616-11e6-8bee-4fc2797f4f76.gif)
