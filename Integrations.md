@@ -5,5 +5,5 @@
 *Troubleshooting  
 
 ##Current integrations
-1Greenhouse  
-2iCims
+1 Greenhouse  
+2 iCims
