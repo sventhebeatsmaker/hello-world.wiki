@@ -4,5 +4,5 @@
 
 ##FAQs
 *[Deployment](https://github.com/sventhebeatsmaker/hello-world/wiki/Integrations)
-*[Integrations](https://github.com/sventhebeatsmaker/hello-world/wiki/Integrations)  
+*[Integrations](https://github.com/sventhebeatsmaker/hello-world/wiki/Integrations)   
 *[Schedule](https://github.com/sventhebeatsmaker/hello-world/wiki/Integrations)  
